@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html,
+  body {
+    @apply bg-white text-gray-900 antialiased;
+  }
+}
+
+::selection {
+  @apply bg-emerald-200 text-emerald-900;
+}
