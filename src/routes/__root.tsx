@@ -14,12 +14,12 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       {
-        title: "PlateCheck — AI-Powered Invoice & AP Automation for Restaurants",
+        title: "OrderSnitch — AI-Powered Invoice & AP Automation for Restaurants",
       },
       {
         name: "description",
         content:
-          "PlateCheck reads invoices in seconds, auto-matches against par levels and purchase orders, and flags price creep. Save 5-10 hours/week on AP.",
+          "OrderSnitch reads invoices in seconds, auto-matches against par levels and purchase orders, and flags price creep. Save 5-10 hours/week on AP.",
       },
     ],
     links: [

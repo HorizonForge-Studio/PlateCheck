@@ -12,9 +12,9 @@ function DemoPage() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
           <div className="flex items-center gap-2">
             <span className="flex h-7 w-7 items-center justify-center rounded-md bg-emerald-600 text-xs font-bold text-white">
-              PC
+              OS
             </span>
-            <span className="text-lg font-bold text-gray-900">PlateCheck</span>
+            <span className="text-lg font-bold text-gray-900">OrderSnitch</span>
           </div>
           <div className="flex items-center gap-4">
             <span className="rounded-full bg-amber-100 px-3 py-1 text-xs font-semibold text-amber-700">
@@ -43,7 +43,7 @@ function DemoPage() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[
             { label: "Invoices This Month", value: "247", change: "+12% vs last month", color: "green" },
-            { label: "Avg. Approval Time", value: "4 min", change: "Was 45 min before PlateCheck", color: "blue" },
+            { label: "Avg. Approval Time", value: "4 min", change: "Was 45 min before OrderSnitch", color: "blue" },
             { label: "Price Creep Alerts", value: "12", change: "Total savings at risk: $847", color: "red" },
             { label: "Par Level Exceptions", value: "5", change: "Over-ordering flagged this week", color: "amber" },
           ].map((kpi) => (
@@ -199,7 +199,7 @@ function DemoPage() {
       <footer className="border-t border-gray-200 bg-white py-6">
         <div className="mx-auto max-w-7xl px-6 text-center">
           <p className="text-xs text-gray-400">
-            This is a simulated product demo. No real data is displayed. &copy; {new Date().getFullYear()} PlateCheck.
+            This is a simulated product demo. No real data is displayed. &copy; {new Date().getFullYear()} OrderSnitch.
           </p>
         </div>
       </footer>

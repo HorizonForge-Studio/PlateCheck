@@ -89,7 +89,7 @@ function Home() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
           <div className="flex items-center gap-2">
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-600 text-sm font-bold text-white">
-              PC
+              OS
             </span>
             <span className="text-xl font-bold text-gray-900">
               {businessName}
@@ -132,7 +132,7 @@ function Home() {
               invoice matching
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">
-              PlateCheck reads invoices in seconds, auto-matches against par
+              OrderSnitch reads invoices in seconds, auto-matches against par
               levels and purchase orders, and flags price creep — so you
               recapture that time and protect your food-cost margin.
             </p>
@@ -159,7 +159,7 @@ function Home() {
                 <div className="h-3 w-3 rounded-full bg-red-400" />
                 <div className="h-3 w-3 rounded-full bg-yellow-400" />
                 <div className="h-3 w-3 rounded-full bg-green-400" />
-                <span className="ml-3 text-xs text-gray-400">PlateCheck Dashboard</span>
+                <span className="ml-3 text-xs text-gray-400">OrderSnitch Dashboard</span>
               </div>
               <div className="p-6">
                 <div className="grid grid-cols-3 gap-4">
@@ -236,13 +236,13 @@ function Home() {
               {
                 step: "01",
                 title: "Upload or email invoices",
-                desc: "Forward vendor invoices to your PlateCheck inbox or upload them directly. Our AI reads them instantly — no templates, no setup.",
+                desc: "Forward vendor invoices to your OrderSnitch inbox or upload them directly. Our AI reads them instantly — no templates, no setup.",
                 icon: "📄",
               },
               {
                 step: "02",
                 title: "Auto-match to POs & par levels",
-                desc: "PlateCheck cross-references every line item against your purchase orders and par-level database. Matches are approved automatically.",
+                desc: "OrderSnitch cross-references every line item against your purchase orders and par-level database. Matches are approved automatically.",
                 icon: "🔍",
               },
               {
@@ -300,7 +300,7 @@ function Home() {
               },
               {
                 title: "Par-Level Tracking",
-                desc: "Set par levels for every ingredient. PlateCheck flags orders that exceed par before you commit — no more over-ordering.",
+                desc: "Set par levels for every ingredient. OrderSnitch flags orders that exceed par before you commit — no more over-ordering.",
                 icon: "📦",
               },
             ].map((feat) => (
@@ -435,7 +435,7 @@ function Home() {
                 <Link to="/demo" className="font-semibold text-white underline underline-offset-2 hover:text-emerald-200">
                   product demo
                 </Link>{" "}
-                to see PlateCheck in action.
+                to see OrderSnitch in action.
               </p>
             </div>
           ) : (
@@ -445,7 +445,7 @@ function Home() {
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-lg text-emerald-100">
                 Join the waitlist. Be the first restaurant in your area to automate
-                AP with PlateCheck.
+                AP with OrderSnitch.
               </p>
               <form
                 onSubmit={handleSubmit}
@@ -501,12 +501,12 @@ function Home() {
           <div className="flex flex-col items-center justify-between gap-6 md:flex-row">
             <div className="flex items-center gap-2">
               <span className="flex h-7 w-7 items-center justify-center rounded-md bg-emerald-600 text-xs font-bold text-white">
-                PC
+                OS
               </span>
               <span className="text-lg font-bold text-gray-900">{businessName}</span>
             </div>
             <p className="text-sm text-gray-500">
-              &copy; {new Date().getFullYear()} PlateCheck. All rights reserved.
+              &copy; {new Date().getFullYear()} OrderSnitch. All rights reserved.
             </p>
           </div>
         </div>
